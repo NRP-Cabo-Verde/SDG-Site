@@ -37,3 +37,4 @@ exclude:
   - README.md
   - LICENSE
 
+other_framework_domain: "http://NRP-Comoros.github.io/ABAS-Site"
